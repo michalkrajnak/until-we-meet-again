@@ -1115,7 +1115,7 @@ body.reunion-live .target-meta {
   display: grid;
   grid-template-columns: minmax(0, 270px) minmax(0, 1fr);
   gap: 28px;
-  align-items: center;
+  align-items: start;
 }
 
 .anniversary-photo-wrap {
@@ -1152,7 +1152,7 @@ body.reunion-live .target-meta {
 .anniversary-paragraphs {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
 }
 
 .anniversary-paragraphs p {

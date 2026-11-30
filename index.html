@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="sk">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#030c12" />
-  <title>Odpočet do shledání — Simčin vánoční odpočet</title>
-  <meta name="description" content="Odpočítáváme každý den, hodinu, minutu a sekundu, než se Simča, Ria a Texas vrátí z Oulu domů na Vánoce." />
+  <title>Odpočet do stretnutia — Simčin vianočný odpočet</title>
+  <meta name="description" content="Odpočítavame každý deň, hodinu, minútu a sekundu, kým sa Simča, Ria a Texas vrátia z Oulu domov na Vianoce." />
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -42,19 +42,19 @@
   <div id="welcome-gate" class="welcome-gate" role="dialog" aria-modal="true" aria-labelledby="welcome-heading">
     <div class="glass-card welcome-card">
       <div class="welcome-emblem" aria-hidden="true">✦</div>
-      <p id="welcome-eyebrow" class="welcome-eyebrow">Oulu, Finsko 🇫🇮 → Doma na Vánoce 🎄</p>
-      <h2 id="welcome-heading" class="welcome-heading">Pro Simču</h2>
+      <p id="welcome-eyebrow" class="welcome-eyebrow">Oulu, Fínsko 🇫🇮 → Doma na Vianoce 🎄</p>
+      <h2 id="welcome-heading" class="welcome-heading">Pre Simču</h2>
       <p id="welcome-text" class="welcome-text">
-        Malý odpočet pod polární září, než se s Riou a Texasem vrátíš domů na Vánoce.
+        Malý odpočet pod polárnou žiarou, kým sa s Riou a Texasom vrátiš domov na Vianoce.
       </p>
 
       <button id="welcome-enter-music" class="welcome-cta" type="button">
-        <span id="welcome-btn-label">Otevřít se zvukem</span>
+        <span id="welcome-btn-label">Otvoriť so zvukom</span>
         <span aria-hidden="true">✦</span>
       </button>
 
       <button id="welcome-enter-silent" class="welcome-silent" type="button">
-        Vstoupit bez zvuku
+        Vstúpiť bez zvuku
       </button>
     </div>
   </div>
@@ -63,18 +63,18 @@
   <header class="top-bar">
     <div class="route-pill">
       <span class="pulse-dot" aria-hidden="true"></span>
-      <span id="route-origin">Oulu, Finsko 🇫🇮</span>
+      <span id="route-origin">Oulu, Fínsko 🇫🇮</span>
       <span class="route-arrow" aria-hidden="true">→</span>
-      <span id="route-home">Doma na Vánoce 🎄</span>
+      <span id="route-home">Doma na Vianoce 🎄</span>
     </div>
 
     <div class="top-controls">
       <div class="lang-switch" role="group" aria-label="Language switcher">
-        <button id="lang-cs" class="lang-btn is-active" type="button" data-lang="cs" aria-pressed="true">CZ</button>
+        <button id="lang-sk" class="lang-btn is-active" type="button" data-lang="sk" aria-pressed="true">SK</button>
         <button id="lang-en" class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
 
-      <button id="music-toggle" class="icon-pill music-pill" type="button" aria-pressed="false" title="Přehrát hudbu">
+      <button id="music-toggle" class="icon-pill music-pill" type="button" aria-pressed="false" title="Prehrať hudbu">
         <span class="music-eq" aria-hidden="true">
           <span class="eq-bar"></span>
           <span class="eq-bar"></span>
@@ -83,9 +83,9 @@
         <span id="music-label" class="music-label">Hudba</span>
       </button>
 
-      <button id="motion-toggle" class="icon-pill" type="button" aria-pressed="false" title="Přepnout animaci polární záře a sněžení">
+      <button id="motion-toggle" class="icon-pill" type="button" aria-pressed="false" title="Prepnúť animáciu polárnej žiary a sneženia">
         <span class="motion-icon" aria-hidden="true">❄</span>
-        <span class="motion-label">Polární záře</span>
+        <span class="motion-label">Polárna žiara</span>
       </button>
     </div>
   </header>
@@ -93,15 +93,15 @@
   <main class="page">
     <!-- Hero & Live Countdown -->
     <section class="hero" aria-labelledby="page-title">
-      <p id="hero-eyebrow" class="eyebrow">Erasmus 2026 · Oulu → Domů</p>
-      <h1 id="page-title" class="hero-title">Odpočet do shledání</h1>
+      <p id="hero-eyebrow" class="eyebrow">Erasmus 2026 · Oulu → Domov</p>
+      <h1 id="page-title" class="hero-title">Odpočet do stretnutia</h1>
       <p id="hero-subtitle" class="hero-subtitle">
-        Odpočítáváme každou vteřinu, než se Simča, Ria a Texas vrátí z Oulu domů na Vánoce.
+        Odpočítavame každú sekundu, kým sa Simča, Ria a Texas vrátia z Oulu domov na Vianoce.
       </p>
 
       <!-- Live Countdown Panel -->
       <div id="countdown-card" class="glass-card countdown-card">
-        <div id="countdown-grid" class="countdown-grid" aria-label="Odpočet do shledání">
+        <div id="countdown-grid" class="countdown-grid" aria-label="Odpočet do stretnutia">
           <div class="time-unit">
             <span id="cd-days" class="time-value">00</span>
             <span id="cd-days-label" class="time-label">Dní</span>
@@ -109,24 +109,24 @@
           <span class="time-sep" aria-hidden="true">:</span>
           <div class="time-unit">
             <span id="cd-hours" class="time-value">00</span>
-            <span id="cd-hours-label" class="time-label">Hodin</span>
+            <span id="cd-hours-label" class="time-label">Hodín</span>
           </div>
           <span class="time-sep" aria-hidden="true">:</span>
           <div class="time-unit">
             <span id="cd-minutes" class="time-value">00</span>
-            <span id="cd-minutes-label" class="time-label">Minut</span>
+            <span id="cd-minutes-label" class="time-label">Minút</span>
           </div>
           <span class="time-sep" aria-hidden="true">:</span>
           <div class="time-unit time-unit-seconds">
             <span id="cd-seconds" class="time-value">00</span>
-            <span id="cd-seconds-label" class="time-label">Sekund</span>
+            <span id="cd-seconds-label" class="time-label">Sekúnd</span>
           </div>
         </div>
 
         <!-- Celebration State (hidden until Dec 24 12:00 or ?preview=reunion) -->
         <div id="celebration-panel" class="celebration-panel" hidden>
-          <span class="celebration-badge" id="celebration-badge">Štědrý den · Konečně spolu</span>
-          <h2 class="celebration-heading" id="celebration-heading">Vítejte doma, Simčo, Rio a Texasi!</h2>
+          <span class="celebration-badge" id="celebration-badge">Štedrý deň · Konečne spolu</span>
+          <h2 class="celebration-heading" id="celebration-heading">Vitajte doma, Simča, Ria a Texas!</h2>
           <p class="celebration-message" id="celebration-message"></p>
         </div>
 
@@ -138,10 +138,10 @@
               <line x1="8" y1="2" x2="8" y2="6"></line>
               <line x1="3" y1="10" x2="21" y2="10"></line>
             </svg>
-            <span id="target-date-text">24. prosince 2026 · 12:00</span>
+            <span id="target-date-text">24. decembra 2026 · 12:00</span>
           </span>
 
-          <div class="live-clocks" aria-label="Aktuální čas">
+          <div class="live-clocks" aria-label="Aktuálny čas">
             <span class="clock-chip">
               <span id="clock-oulu-label" class="clock-city">Oulu</span>
               <strong id="clock-oulu" class="clock-time">--:--</strong>
@@ -168,11 +168,11 @@
       <article id="anniversary-card" class="glass-card anniversary-card" aria-labelledby="anniversary-sealed-title" hidden>
         <div id="anniversary-sealed" class="anniversary-sealed">
           <div class="anniversary-seal" aria-hidden="true">♥</div>
-          <p id="anniversary-badge" class="anniversary-badge">5. prosince · Naše výročí</p>
+          <p id="anniversary-badge" class="anniversary-badge">5. decembra · Naše výročie</p>
           <h2 id="anniversary-sealed-title" class="anniversary-sealed-title"></h2>
           <p id="anniversary-sealed-subtitle" class="anniversary-sealed-subtitle"></p>
           <button id="anniversary-open-btn" class="anniversary-cta" type="button">
-            <span id="anniversary-open-label">Otevřít vzkaz</span>
+            <span id="anniversary-open-label">Otvoriť odkaz</span>
             <span aria-hidden="true">♥</span>
           </button>
         </div>
@@ -183,7 +183,7 @@
               <img id="anniversary-photo" class="anniversary-photo" src="" alt="" loading="lazy" />
             </div>
             <div class="anniversary-letter-body">
-              <p id="anniversary-letter-badge" class="anniversary-badge">5. prosince · Naše výročí</p>
+              <p id="anniversary-letter-badge" class="anniversary-badge">5. decembra · Naše výročie</p>
               <h2 id="anniversary-heading" class="anniversary-heading"></h2>
               <div id="anniversary-paragraphs" class="anniversary-paragraphs"></div>
               <div class="anniversary-letter-footer">
@@ -199,11 +199,11 @@
       <article id="nameday-card" class="glass-card nameday-card" aria-labelledby="nameday-sealed-title" hidden>
         <div id="nameday-sealed" class="anniversary-sealed nameday-sealed">
           <div class="anniversary-seal nameday-seal" aria-hidden="true">✨</div>
-          <p id="nameday-badge" class="anniversary-badge nameday-badge">12. prosince · Simčin svátek</p>
+          <p id="nameday-badge" class="anniversary-badge nameday-badge">12. decembra · Simčine meniny</p>
           <h2 id="nameday-sealed-title" class="anniversary-sealed-title nameday-sealed-title"></h2>
           <p id="nameday-sealed-subtitle" class="anniversary-sealed-subtitle"></p>
           <button id="nameday-open-btn" class="anniversary-cta nameday-cta" type="button">
-            <span id="nameday-open-label">Rozbalit přání</span>
+            <span id="nameday-open-label">Rozbaliť prianie</span>
             <span aria-hidden="true">✨</span>
           </button>
         </div>
@@ -214,7 +214,7 @@
               <img id="nameday-photo" class="anniversary-photo nameday-photo" src="" alt="" loading="lazy" />
             </div>
             <div class="anniversary-letter-body">
-              <p id="nameday-letter-badge" class="anniversary-badge nameday-badge">12. prosince · Simčin svátek</p>
+              <p id="nameday-letter-badge" class="anniversary-badge nameday-badge">12. decembra · Simčine meniny</p>
               <h2 id="nameday-heading" class="anniversary-heading nameday-heading"></h2>
               <div id="nameday-paragraphs" class="anniversary-paragraphs"></div>
               <div class="anniversary-letter-footer nameday-letter-footer">
@@ -230,8 +230,8 @@
       <div class="glass-card progress-card" aria-labelledby="progress-heading">
         <div class="progress-header">
           <div>
-            <h2 id="progress-heading" class="section-kicker">Průběh Erasmu</h2>
-            <p id="progress-summary" class="progress-summary">Počítám cestu…</p>
+            <h2 id="progress-heading" class="section-kicker">Priebeh Erasmu</h2>
+            <p id="progress-summary" class="progress-summary">Počítam cestu…</p>
           </div>
           <div class="progress-percent-wrap">
             <span id="progress-percent" class="progress-percent">0.0%</span>
@@ -244,7 +244,7 @@
             id="progress-bar"
             class="journey-track"
             role="progressbar"
-            aria-label="Průběh Erasmu"
+            aria-label="Priebeh Erasmu"
             aria-valuemin="0"
             aria-valuemax="100"
             aria-valuenow="0"
@@ -260,13 +260,13 @@
         </div>
 
         <div class="journey-endpoints">
-          <span id="progress-start-endpoint">18. srpna · Oulu 🇫🇮</span>
+          <span id="progress-start-endpoint">18. augusta · Oulu 🇫🇮</span>
           <span id="days-stat" class="days-stat"></span>
-          <span id="progress-end-endpoint">24. prosince, 12:00 · Doma 🎄</span>
+          <span id="progress-end-endpoint">24. decembra, 12:00 · Doma 🎄</span>
         </div>
 
         <div class="festive-strip-wrap">
-          <p id="festive-strip-label" class="festive-strip-label">Sváteční milníky cestou domů</p>
+          <p id="festive-strip-label" class="festive-strip-label">Sviatočné míľniky cestou domov</p>
           <div id="festive-milestones" class="festive-milestones" role="list"></div>
         </div>
       </div>
@@ -276,13 +276,13 @@
     <section class="two-worlds-section" aria-labelledby="two-worlds-heading">
       <div class="two-worlds-header">
         <div>
-          <p id="two-worlds-kicker" class="section-kicker">Živě právě teď</p>
-          <h2 id="two-worlds-heading" class="section-title">Dva světy pod jedním nebem</h2>
+          <p id="two-worlds-kicker" class="section-kicker">Živo práve teraz</p>
+          <h2 id="two-worlds-heading" class="section-title">Dva svety pod jedným nebom</h2>
         </div>
         <span id="two-worlds-distance" class="distance-pill">
           <span class="distance-dot" aria-hidden="true"></span>
           <strong id="distance-value">1 834 km</strong>
-          <span id="distance-label">vzdušnou čarou</span>
+          <span id="distance-label">vzdušnou čiarou</span>
         </span>
       </div>
 
@@ -292,7 +292,7 @@
           <div class="world-panel world-panel-oulu">
             <div class="world-top">
               <div>
-                <h3 id="world-oulu-name" class="world-city">Oulu, Finsko 🇫🇮</h3>
+                <h3 id="world-oulu-name" class="world-city">Oulu, Fínsko 🇫🇮</h3>
                 <p id="world-oulu-sub" class="world-sub">65° N · Arktický sever</p>
               </div>
               <time id="world-oulu-time" class="world-clock">--:--</time>
@@ -302,14 +302,14 @@
               <span id="world-oulu-icon" class="weather-glyph" aria-hidden="true">❄</span>
               <div class="weather-main">
                 <span id="world-oulu-temp" class="weather-temp">--°</span>
-                <span id="world-oulu-desc" class="weather-desc">Načítám počasí…</span>
+                <span id="world-oulu-desc" class="weather-desc">Načítavam počasie…</span>
               </div>
               <span id="world-oulu-feels" class="weather-feels"></span>
             </div>
 
             <div class="world-daylight">
               <div class="daylight-meta">
-                <span id="world-oulu-daylight-label" class="daylight-label">Denní světlo</span>
+                <span id="world-oulu-daylight-label" class="daylight-label">Denné svetlo</span>
                 <strong id="world-oulu-daylight-val" class="daylight-val">--</strong>
               </div>
               <div class="daylight-bar-track" aria-hidden="true">
@@ -343,14 +343,14 @@
               <span id="world-home-icon" class="weather-glyph" aria-hidden="true">☁</span>
               <div class="weather-main">
                 <span id="world-home-temp" class="weather-temp">--°</span>
-                <span id="world-home-desc" class="weather-desc">Načítám počasí…</span>
+                <span id="world-home-desc" class="weather-desc">Načítavam počasie…</span>
               </div>
               <span id="world-home-feels" class="weather-feels"></span>
             </div>
 
             <div class="world-daylight">
               <div class="daylight-meta">
-                <span id="world-home-daylight-label" class="daylight-label">Denní světlo</span>
+                <span id="world-home-daylight-label" class="daylight-label">Denné svetlo</span>
                 <strong id="world-home-daylight-val" class="daylight-val">--</strong>
               </div>
               <div class="daylight-bar-track" aria-hidden="true">
@@ -370,7 +370,7 @@
         <div id="aurora-live-strip" class="aurora-live-strip">
           <div class="aurora-strip-head">
             <span class="aurora-strip-dot" aria-hidden="true"></span>
-            <span id="aurora-strip-title" class="aurora-strip-title">Polární záře nad Oulu</span>
+            <span id="aurora-strip-title" class="aurora-strip-title">Polárna žiara nad Oulu</span>
             <span id="aurora-kp-badge" class="aurora-kp-badge">Kp --</span>
           </div>
           <div id="aurora-meter" class="aurora-meter" aria-hidden="true">
@@ -384,7 +384,7 @@
             <span class="kp-seg"></span>
             <span class="kp-seg"></span>
           </div>
-          <p id="aurora-status-text" class="aurora-status-text">Kontroluji sluneční aktivitu…</p>
+          <p id="aurora-status-text" class="aurora-status-text">Kontrolujem slnečnú aktivitu…</p>
         </div>
       </div>
     </section>
@@ -393,11 +393,11 @@
     <section class="gallery-section" aria-labelledby="gallery-heading">
       <div class="gallery-header">
         <div>
-          <p id="gallery-kicker" class="section-kicker">Vzpomínky &amp; Tvoje smečka</p>
-          <h2 id="gallery-heading" class="section-title">Naše společné chvíle</h2>
+          <p id="gallery-kicker" class="section-kicker">Spomienky &amp; Tvoja svorka</p>
+          <h2 id="gallery-heading" class="section-title">Naše spoločné chvíle</h2>
         </div>
 
-        <div id="category-filters" class="filter-pills" role="tablist" aria-label="Filtr fotek podle kategorie"></div>
+        <div id="category-filters" class="filter-pills" role="tablist" aria-label="Filter fotiek podľa kategórie"></div>
       </div>
 
       <div class="glass-card slideshow-card">
@@ -406,18 +406,18 @@
           <img id="slide-backdrop" class="slide-backdrop" src="" alt="" aria-hidden="true" />
 
           <!-- Active crisp image or video -->
-          <button id="slide-open-lightbox" class="slide-image-btn" type="button" aria-label="Otevřít na celou obrazovku">
+          <button id="slide-open-lightbox" class="slide-image-btn" type="button" aria-label="Otvoriť na celú obrazovku">
             <img id="slide-image" class="slide-image" src="" alt="" decoding="async" />
             <video id="slide-video" class="slide-video" muted playsinline preload="metadata" hidden></video>
           </button>
 
           <!-- Navigation arrows -->
-          <button id="slide-prev" class="slide-nav slide-nav-prev" type="button" aria-label="Předchozí fotka">
+          <button id="slide-prev" class="slide-nav slide-nav-prev" type="button" aria-label="Predchádzajúca fotka">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="15 18 9 12 15 6"></polyline>
             </svg>
           </button>
-          <button id="slide-next" class="slide-nav slide-nav-next" type="button" aria-label="Další fotka">
+          <button id="slide-next" class="slide-nav slide-nav-next" type="button" aria-label="Ďalšia fotka">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="9 18 15 12 9 6"></polyline>
             </svg>
@@ -432,10 +432,10 @@
 
             <div class="slide-actions">
               <span id="slide-counter" class="slide-counter">1 / 5</span>
-              <button id="slide-mute-toggle" class="slide-control-btn" type="button" aria-label="Zapnout zvuk videa" hidden>
+              <button id="slide-mute-toggle" class="slide-control-btn" type="button" aria-label="Zapnúť zvuk videa" hidden>
                 <span id="mute-toggle-icon" aria-hidden="true">🔇</span>
               </button>
-              <button id="slide-play-toggle" class="slide-control-btn" type="button" aria-label="Pozastavit prezentaci">
+              <button id="slide-play-toggle" class="slide-control-btn" type="button" aria-label="Pozastaviť prezentáciu">
                 <span id="play-toggle-icon" aria-hidden="true">❚❚</span>
               </button>
             </div>
@@ -448,15 +448,15 @@
         </div>
 
         <!-- Thumbnail Strip -->
-        <div id="slide-thumbs" class="slide-thumbs" role="list" aria-label="Náhledy fotek"></div>
+        <div id="slide-thumbs" class="slide-thumbs" role="list" aria-label="Náhľady fotiek"></div>
       </div>
     </section>
 
     <!-- Two Places, One Countdown: In Oulu & Waiting at Home -->
     <section class="crew-section" aria-labelledby="oulu-heading">
       <div class="crew-header">
-        <p id="oulu-kicker" class="section-kicker">Právě v Oulu, Finsko 🇫🇮</p>
-        <h2 id="oulu-heading" class="section-title">Severský dobrodružný tým</h2>
+        <p id="oulu-kicker" class="section-kicker">Práve v Oulu, Fínsko 🇫🇮</p>
+        <h2 id="oulu-heading" class="section-title">Severský dobrodružný tím</h2>
       </div>
 
       <div id="oulu-grid" class="crew-grid crew-grid-3"></div>
@@ -464,8 +464,8 @@
 
     <section class="crew-section" aria-labelledby="crew-heading">
       <div class="crew-header">
-        <p id="home-kicker" class="section-kicker">Čekáme doma 🎄</p>
-        <h2 id="crew-heading" class="section-title">Všichni, komu se po Tobě stýská</h2>
+        <p id="home-kicker" class="section-kicker">Čakáme doma 🎄</p>
+        <h2 id="crew-heading" class="section-title">Všetci, ktorým chýbaš</h2>
       </div>
 
       <div id="crew-grid" class="crew-grid crew-grid-2"></div>
@@ -473,29 +473,29 @@
   </main>
 
   <footer class="site-footer">
-    <p id="footer-text">S láskou vytvořil Mišák pro Simču · Pod stejným zimním nebem ✦</p>
+    <p id="footer-text">S láskou vytvoril Mišák pre Simču · Pod rovnakým zimným nebom ✦</p>
   </footer>
 
   <!-- Background Audio Host (native <audio> or YouTube IFrame fallback) -->
   <div id="yt-music-wrap" class="yt-music-wrap">
     <div class="yt-music-bar">
-      <span id="yt-music-hint" class="yt-music-hint">Klepni ▶ pro spuštění hudby</span>
-      <button id="yt-music-dismiss" class="yt-music-dismiss" type="button" aria-label="Zavřít přehrávač">✕</button>
+      <span id="yt-music-hint" class="yt-music-hint">Ťukni ▶ pre spustenie hudby</span>
+      <button id="yt-music-dismiss" class="yt-music-dismiss" type="button" aria-label="Zavrieť prehrávač">✕</button>
     </div>
     <div id="yt-music-host" class="yt-music-host"></div>
   </div>
 
   <!-- Native Fullscreen Photo Lightbox -->
-  <dialog id="lightbox-dialog" class="lightbox-dialog" aria-label="Prohlížeč fotek">
+  <dialog id="lightbox-dialog" class="lightbox-dialog" aria-label="Prehliadač fotiek">
     <div class="lightbox-shell">
-      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Zavřít náhled">✕</button>
-      <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Předchozí fotka">‹</button>
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Zavrieť náhľad">✕</button>
+      <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Predchádzajúca fotka">‹</button>
       <figure class="lightbox-figure">
         <img id="lightbox-image" class="lightbox-image" src="" alt="" />
         <video id="lightbox-video" class="lightbox-image" controls playsinline hidden></video>
         <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
       </figure>
-      <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Další fotka">›</button>
+      <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Ďalšia fotka">›</button>
     </div>
   </dialog>
 </body>

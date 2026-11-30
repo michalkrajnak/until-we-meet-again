@@ -17,7 +17,7 @@
     advent4: new Date('2026-12-20T12:00:00+01:00').getTime(),
   };
 
-  // Resolve initial language (?lang= > localStorage > config.defaultLang ('cs'))
+  // Resolve initial language (?lang= > localStorage > config.defaultLang ('sk'))
   const storedLang = (() => {
     try {
       return window.localStorage.getItem('reunion-lang');
@@ -25,8 +25,8 @@
       return null;
     }
   })();
-  const requestedLang = urlParams.get('lang') || storedLang || config.defaultLang || 'cs';
-  let currentLang = config.i18n[requestedLang] ? requestedLang : 'cs';
+  const requestedLang = urlParams.get('lang') || storedLang || config.defaultLang || 'sk';
+  let currentLang = config.i18n[requestedLang] ? requestedLang : 'sk';
 
   const startMs = new Date(config.erasmusStart).getTime();
   const targetMs = new Date(config.reunionDate).getTime();
@@ -193,13 +193,13 @@
   }
 
   function pluralizeUnit(lang, n, unit) {
-    if (lang === 'cs') {
+    if (lang === 'sk') {
       const forms = {
-        day: ['Den', 'Dny', 'Dní'],
-        dayLower: ['den', 'dny', 'dní'],
-        hour: ['Hodina', 'Hodiny', 'Hodin'],
-        minute: ['Minuta', 'Minuty', 'Minut'],
-        second: ['Sekunda', 'Sekundy', 'Sekund'],
+        day: ['Deň', 'Dni', 'Dní'],
+        dayLower: ['deň', 'dni', 'dní'],
+        hour: ['Hodina', 'Hodiny', 'Hodín'],
+        minute: ['Minúta', 'Minúty', 'Minút'],
+        second: ['Sekunda', 'Sekundy', 'Sekúnd'],
       }[unit];
       if (n === 1) return forms[0];
       if (n >= 2 && n <= 4) return forms[1];
@@ -264,7 +264,7 @@
   }
 
   function formatTargetDate(lang) {
-    const locale = lang === 'cs' ? 'cs-CZ' : 'en-US';
+    const locale = lang === 'sk' ? 'sk-SK' : 'en-US';
     const datePart = new Intl.DateTimeFormat(locale, {
       day: 'numeric',
       month: 'long',
@@ -277,7 +277,7 @@
       hour12: false,
       timeZone: config.home.timeZone,
     }).format(new Date(targetMs));
-    return lang === 'cs' ? `${datePart} · ${timePart}` : `${datePart} · ${timePart} CET`;
+    return lang === 'sk' ? `${datePart} · ${timePart}` : `${datePart} · ${timePart} CET`;
   }
 
   function pad2(n) {
@@ -439,7 +439,7 @@
       const pct = Math.min(100, Math.max(0, ((mTime - startMs) / totalDuration) * 100));
       const isToday = isDateKeyToday(m.dateKey, keys);
       const isReached = m.dateKey ? isDateKeyReached(m.dateKey, keys) : nowMs >= mTime;
-      const labelText = m.label[currentLang] || m.label.cs;
+      const labelText = m.label[currentLang] || m.label.sk;
 
       const dot = document.createElement('span');
       const kindClass = m.kind ? ` milestone-dot--${m.kind}` : '';
@@ -771,7 +771,7 @@
     const override = config.photoCaptions && config.photoCaptions[fileName];
     if (!override) return '';
     if (typeof override === 'string') return override;
-    return override[currentLang] || override.cs || override.en || '';
+    return override[currentLang] || override.sk || override.cs || override.en || '';
   }
 
   function getPhotoCaption(photo) {
@@ -1506,7 +1506,7 @@
     el.twoWorldsKicker.textContent = tw.kicker;
     el.twoWorldsHeading.textContent = tw.title;
     if (el.distanceValue && config.distanceKm) {
-      const formattedDist = new Intl.NumberFormat(currentLang === 'cs' ? 'cs-CZ' : 'en-US').format(
+      const formattedDist = new Intl.NumberFormat(currentLang === 'sk' ? 'sk-SK' : 'en-US').format(
         config.distanceKm
       );
       el.distanceValue.textContent = `${formattedDist} km`;
@@ -1659,7 +1659,7 @@
   }
 
   // =========================================================
-  // Language Switching (CZ default / EN)
+  // Language Switching (SK default / EN)
   // =========================================================
   function applyLanguage(lang) {
     if (!config.i18n[lang]) return;

@@ -1,9 +1,9 @@
-# Odpočet do shledání / Until We Meet Again
+# Odpočet do stretnutia / Until We Meet Again
 
-Osobná dvojjazyčná (**CZ** predvolená / **EN**) odpočítavacia stránka pre **Simču** (spolu s **Riou a Texasom**) počas jej Erasmu vo fínskom **Oulu** (18. 8. – 24. 12. 2026 o 12:00), na ktorú doma čakajú **Mišák**, rodičia **Mamka & Taťka** a kone **Bony E** a **Gorny**.
+Osobná dvojjazyčná (**SK** predvolená / **EN**) odpočítavacia stránka pre **Simču** (spolu s **Riou a Texasom**) počas jej Erasmu vo fínskom **Oulu** (18. 8. – 24. 12. 2026 o 12:00), na ktorú doma čakajú **Mišák**, rodičia **Mamka & Taťka** a kone **Bony E** a **Gorny**.
 
 ## Čo stránka obsahuje
-- **Česká (predvolená) a anglická verzia** s prepínačom `CZ | EN` v hornej lište (pamätá si voľbu v `localStorage`).
+- **Slovenská (predvolená) a anglická verzia** s prepínačom `SK | EN` v hornej lište (pamätá si voľbu v `localStorage`).
 - **Živý odpočet** (dni, hodiny, minúty, sekundy) do 24. 12. o 12:00 + špeciálna vianočná obrazovka po dobehnutí odpočtu (`?preview=reunion`).
 - **Progress bar celého Erasmu** (18. august → 24. december) s percentami, počtom prejdených/ostávajúcich dní a míľnikmi.
 - **Téma polárnej žiary a zimného Oulu** s jemným snežením, hviezdami a tlačidlom na pozastavenie animácií.
