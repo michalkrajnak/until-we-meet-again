@@ -1270,6 +1270,14 @@ body.reunion-live .target-meta {
   color: #f0fdfa;
 }
 
+.nameday-card .anniversary-paragraphs {
+  gap: 20px;
+}
+
+.nameday-card .anniversary-paragraphs p {
+  line-height: 1.85;
+}
+
 .nameday-letter-footer {
   border-top-color: rgba(165, 248, 242, 0.18);
 }

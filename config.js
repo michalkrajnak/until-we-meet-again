@@ -33,7 +33,7 @@ window.REUNION_CONFIG = {
   // Special Dec 12 Name Day Moment (automatically unlocks on 12. 12. 2026; preview with ?preview=nameday)
   nameDay: {
     dateKey: '2026-12-12',
-    photo: 'media/dogs/Screenshot 2026-04-28 at 17.27.49.jpg',
+    photo: 'media/simca/568662371_1430813695583872_7273884623622830832_n.jpg',
   },
 
   // Milestones shown along the Erasmus progress bar & festive December strip
@@ -258,17 +258,19 @@ window.REUNION_CONFIG = {
       },
       nameDay: {
         badge: '12. decembra · Simčine meniny',
-        sealedTitle: 'Všetko najlepšie k meninám, Simi!',
-        sealedSubtitle: 'Až na sever do Oulu Ti dnes letí jedno špeciálne prianie k Tvojim meninám.',
+        sealedTitle: 'Všetko najlepšie k meninám, láska!',
+        sealedSubtitle: 'Posielam Ti prianie aspoň takto virtuálne na diaľku.',
         openBtn: 'Rozbaliť prianie',
         closeBtn: 'Zavrieť prianie',
-        heading: 'Krásne meniny, Simi! ✨',
+        heading: 'Krásne meniny, láska! ✨',
         paragraphs: [
-          'Krásneho 12. decembra! Posielame Ti z Brna až pod polárnu žiaru obrovské prianie k meninám – nech máš dnes v Oulu krásny zimný deň s Riou a Texasom a veľa dôvodov na úsmev.',
-          'Prajem Ti hlavne, aby si v sebe vždy našla tú obrovskú silu a odhodlanie, s ktorými si ideš za svojimi snami. Zvládla si toho na severe toľko a obdivujem, aká silná, statočná a odhodlaná dokážeš byť – ostaň presne taká a nikdy o sebe nepochybuj.',
-          'Držíme Ti palce na každý krok – tu doma na Teba myslia Mišák, Mamka & Taťka aj Bony E s Gornym. Už len 12 dní a oslávime Tvoje meniny poriadne spolu doma!',
+          'Nastal deň Tvojich menín – áno, spomenul som si. 😄',
+          'Prajem Ti veľa zdravia, šťastia, lásky a úspechov – a aby si bola naďalej plná odhodlania a síl na zvládnutie každej výzvy, ktorú pred Teba postaví osud či Ty sama.',
+          'Dúfam, že sa darček páči a cítiš sa v ňom príjemne a sexy. Pretože presne tak vyzeráš (aj v pyžame alebo v čomkoľvek inom) 😘',
+          'Už len 12 dní…',
+          'Krásny deň Ti prajem 💙',
         ],
-        signature: 'Všetko najlepšie praje Mišák & celý domáci tím ✦',
+        signature: 'Tvoj Mišák',
       },
       specialDays: {
         advent1: {
@@ -483,17 +485,19 @@ window.REUNION_CONFIG = {
       },
       nameDay: {
         badge: 'December 12 · Simča’s Name Day',
-        sealedTitle: 'Happy Name Day, Simča!',
-        sealedSubtitle: 'A special name-day wish is flying all the way north to Oulu for you today.',
+        sealedTitle: 'Happy Name Day, my love!',
+        sealedSubtitle: 'Sending you my wishes, at least virtually from afar.',
         openBtn: 'Open card',
         closeBtn: 'Close card',
-        heading: 'Happy Name Day, Simča! ✨',
+        heading: 'Happy Name Day, my love! ✨',
         paragraphs: [
-          'Happy December 12! Sending the biggest name-day wishes from Brno all the way under the northern lights — may your day in Oulu with Ria and Texas be bright, cozy, and full of smiles.',
-          'Above all, I wish you to always carry that incredible strength and determination you show when chasing your dreams. You have conquered so much up north, and I admire how strong, brave, and determined you are — stay just like that, and never doubt yourself.',
-          'Cheering you on every step of the way — Mišák, Mom & Dad, Bony E, and Gorny are all thinking of you. Only 12 more days until we celebrate properly together at home!',
+          'Your name day is here – yes, I remembered. 😄',
+          'I wish you plenty of health, happiness, love, and success – and may you keep being full of determination and strength to conquer every challenge that fate or you yourself put in your path.',
+          'I hope you like the gift and feel comfortable and sexy in it. Because you look just like that (even in pajamas or anything else) 😘',
+          'Only 12 days left…',
+          'Wishing you a wonderful day 💙',
         ],
-        signature: 'With love from Mišák & the whole home crew ✦',
+        signature: 'Your Mišák',
       },
       specialDays: {
         advent1: {
