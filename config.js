@@ -1,5 +1,5 @@
 /**
- * Configuration for Odpočet do stretnutia / Until We Meet Again
+ * Configuration for Odpočet do stretnutia / After We Meet Again
  *
  * Default language is Slovak ('sk'), with a live switcher to English ('en').
  * Edit dates, texts, and optional photo captions here.
@@ -388,7 +388,7 @@ window.REUNION_CONFIG = {
     },
 
     en: {
-      pageTitle: 'Until We Meet Again — Simča’s Christmas Countdown',
+      pageTitle: 'After We Meet Again — Simča’s Christmas Countdown',
       routeOrigin: 'Oulu, Finland 🇫🇮',
       routeHome: 'Home for Christmas 🎄',
       auroraOn: 'Aurora On',
@@ -403,7 +403,7 @@ window.REUNION_CONFIG = {
       welcomeBtn: 'Open with music',
       welcomeSilent: 'Enter without music',
       eyebrow: 'Erasmus 2026 · Oulu → Home',
-      title: 'Until We Meet Again',
+      title: 'After We Meet Again',
       subtitle: 'Counting every moment until Simča, Ria & Texas come home from Oulu for Christmas.',
       clockOulu: 'Oulu',
       clockHome: 'Brno',

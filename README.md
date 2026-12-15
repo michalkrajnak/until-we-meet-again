@@ -1,4 +1,4 @@
-# Odpočet do stretnutia / Until We Meet Again
+# Odpočet do stretnutia / After We Meet Again
 
 Osobná dvojjazyčná (**SK** predvolená / **EN**) odpočítavacia stránka pre **Simču** (spolu s **Riou a Texasom**) počas jej Erasmu vo fínskom **Oulu** (18. 8. – 24. 12. 2026 o 12:00), na ktorú doma čakajú **Mišák**, rodičia **Mamka & Taťka** a kone **Bony E** a **Gorny**.
 
